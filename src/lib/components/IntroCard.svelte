@@ -19,14 +19,6 @@
             <h1 transition:fly|global="{{ y: 20, duration: 500, easing: quintInOut, delay: 350 }}" class="text-6xl -lg:text-4xl -xs:text-2xl sm:pb-0">Software Engineer</h1>
         </div>
         <p transition:fly|global="{{ y: 20, duration: 500, easing: quintInOut, delay: 450 }}" class="text-2xl dark:text-purple-900 text-purple-600 -lg:text-lg">I am a Lewis University Computer Science graduate.</p>
-        <a transition:fly|global="{{ y: 20, duration: 500, easing: quintInOut, delay: 450 }}" 
-        class="text-2xl -lg:text-lg hover:text-purple-600 dark:hover:text-purple-900 transition ease-in-out duration-300 w-fit"
-        href="https://blog.maxlewis.dev"
-        target="_blank"
-        rel="noreferrer"
-        aria-label="Blog"
-        title="Blog"
-        >Check out my Blog!</a>
     </div>
 </div>
 {/if}

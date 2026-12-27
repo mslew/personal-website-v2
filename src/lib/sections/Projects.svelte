@@ -28,6 +28,7 @@
             </div>
         </div>
     </div>
+    <!--
     <div class="h-full w-full flex flex-col justify-items-center place-items-center">
         <div class="reveal flex flex-row items-center gap-4 mb-8 mt-8">
             <div class="border dark:border-white border-black ml-2 pr-52 -2xl:pr-36 -xl:pr-24 -lg:pr-20 -md:pr-16"></div>
@@ -41,7 +42,7 @@
                 link={project.link} description={project.description}/>
             {/each}
         </div>
-    </div>
+    </div>-->
 </section>
 
 <style>

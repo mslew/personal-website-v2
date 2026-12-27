@@ -18,7 +18,7 @@
       "githubIcon": true,
       "externalIcon": true,
       "github": "https://github.com/mslew/math-tutor",
-      "link": "https://yellow-ocean-02e8fd010.1.azurestaticapps.net/",
+      "link": "",
       "description": [
         "This application tutors students in mathematics with a dynamic leveling and points system."
       ]
@@ -51,7 +51,7 @@
       "githubIcon": true,
       "externalIcon": true,
       "github": "https://github.com/mslew/movie-deck",
-      "link": "https://movie-deck-1847e.web.app/#/",
+      "link": "",
       "description": [
         " This application allows users to sign in and rate their favorite movies."
       ]
